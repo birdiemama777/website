@@ -78,6 +78,8 @@
   p{margin:0 0 1.1rem;color:var(--ink-soft)}
   a{color:var(--accent-dark);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
   a:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:2px}
+  /* amber is too faint on the green areas; white reads there */
+  .book-bar .alt a:focus-visible,footer a:focus-visible{outline-color:#fff}
 
   .rates{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.4rem 1.4rem;margin:0 0 1.2rem}
   .rate{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;
@@ -114,6 +116,8 @@
       background:var(--accent);border-top:1px solid rgba(255,255,255,.25)}
     .stick a{flex:1;text-align:center;padding:.55rem .5rem;font-size:1rem;min-height:2.75rem;line-height:1.5}
     .stick[hidden]{display:none}
+    /* keep keyboard focus from landing underneath the bar */
+    html{scroll-padding-bottom:5rem}
     /* reserve room under the footer for the bar, in the footer's own green */
     /* body>footer outranks the plain footer shorthand declared further down */
     body>footer{padding-bottom:6.2rem}
